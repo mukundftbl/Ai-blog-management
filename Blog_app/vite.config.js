@@ -8,5 +8,5 @@ export default defineConfig({
     react(),
      tailwindcss()
   ],
-  base: "/Blog-website/",
+  base: "/Ai-blog-management/",
 })
