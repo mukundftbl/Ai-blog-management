@@ -6,7 +6,7 @@ import { AppProvider } from './context/AppContext.jsx'
 
 
 createRoot(document.getElementById("root")).render(
-  <BrowserRouter basename="/Blog-website">
+  <BrowserRouter basename="/Ai-blog-management">
     <AppProvider>
       <App />
     </AppProvider>
