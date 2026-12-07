@@ -10,6 +10,7 @@ The application allows users to explore blogs while administrators can create, m
 https://mukundftbl.github.io/Ai-blog-management/
 
 ADMIN_EMAIL = "admin@example.com"
+
 ADMIN_PASSWORD = "user123"
 
 ---
